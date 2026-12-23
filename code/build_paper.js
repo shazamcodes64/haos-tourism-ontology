@@ -372,9 +372,9 @@ function build() {
   add(new Paragraph({
     alignment: AlignmentType.CENTER, spacing: { after: 60 },
     children: wrapComment([new TextRun({ font: FONT, size: 22, text: "Shazur Rahman" }), new TextRun({ font: FONT, size: 22, text: "1", superScript: true }),
-      new TextRun({ font: FONT, size: 22, text: ", [Co-author names]" }), new TextRun({ font: FONT, size: 22, text: "1", superScript: true }),
-      new TextRun({ font: FONT, size: 22, text: ", Anousouya Devi" }), new TextRun({ font: FONT, size: 22, text: "1,*", superScript: true })],
-    "Add the co-authors in the agreed order and check how maam’s name should appear (initials, title)."),
+      new TextRun({ font: FONT, size: 22, text: ", Subhankar Biswal" }), new TextRun({ font: FONT, size: 22, text: "1", superScript: true }),
+      new TextRun({ font: FONT, size: 22, text: ", Anousouya Devi" }), new TextRun({ font: FONT, size: 22, text: "1", superScript: true })],
+    "Check the author order with maam and how her name should appear (initials, title). Subhankar is listed under the same department; change it if that is wrong."),
   }));
   add(new Paragraph({
     alignment: AlignmentType.CENTER, spacing: { after: 40 },
@@ -382,8 +382,7 @@ function build() {
       new TextRun({ font: FONT, size: 19, italics: true, text: "Department of Computational Intelligence, School of Computing, SRM Institute of Science and Technology, Kattankulathur, Chennai 603203, India" })],
     "Confirm the department name and address format with maam. (The old draft said “Kattankulatham”; the campus is Kattankulathur.)"),
   }));
-  add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 240 },
-    children: [new TextRun({ font: FONT, size: 19, text: "*Corresponding author: [e-mail address]" })] }));
+  add(new Paragraph({ spacing: { after: 120 }, children: [] }));
 
   add(new Paragraph({ spacing: { after: 80 }, children: [new TextRun({ font: FONT, size: 22, bold: true, text: "Abstract" })] }));
   add(P(reg("Ontology-based tourism recommenders often explain a suggestion through the concept hierarchy: you liked an Italian restaurant, and Continental food is also European dining. The similarity behind such a reason comes from the taxonomy, and Wu-Palmer is a common choice. We test whether it predicts where people go next. We also propose HAOS (Hybrid Adaptive Ontology Similarity), which learns how much each level of the hierarchy should count and blends it with co-visit evidence, using the ontology mainly for category pairs with little behavioural evidence. On 0.8 million Foursquare check-ins from New York and Tokyo, in six category universes, HAOS raises NDCG@10 for new categories over Wu-Palmer by 0.021 to 0.081 (Holm-adjusted p < 0.0001) and has higher sensitivity in every universe. Almost all of this gain comes from behaviour. Taxonomy similarity alone never beats popularity, tuning keeps very little of the hierarchy, and removing the taxonomy from HAOS changes NDCG@10 by at most 0.005. The reasons HAOS gives pass a deletion test for 82–91% of users but rest on the taxonomy for at most 1.2%. An Ooty case study adds a simulated capacity penalty driven by the demand forecast."),
@@ -591,8 +590,8 @@ function build() {
   add(P(reg("The authors used Claude (Anthropic) to help develop the method, to write and run the experiment code, to find and check references, and to draft and edit the text. The authors reviewed the content and take full responsibility for the publication."),
     { lead: "Declaration of generative AI use. ", comment: "This says what the tool actually did. The second sentence has to be true when you submit: go through the method, the numbers and the text yourselves first. Show this to maam, and check the journal’s AI policy, since some restrict AI-drafted text." }));
   add(P(reg("The authors declare no competing interests. [Confirm.]"), { lead: "Competing interests. " }));
-  add(P(reg("[None, or the funding source.]"), { lead: "Funding. " }));
-  add(P(reg("[Who did what, e.g. in CRediT form.]"), { lead: "Author contributions. " }));
+  add(P(reg("This research received no external funding."), { lead: "Funding. " }));
+  add(P(reg("Shazur Rahman: conceptualization, investigation, writing. Subhankar Biswal: software. Anousouya Devi: supervision."), { lead: "Author contributions. ", comment: "All three authors should agree to this line. Software should reflect what Subhankar has actually done on the code (writing, running, testing or maintaining it)." }));
 }
 
 // ------------------------------------------------------------------ assemble
