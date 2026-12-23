@@ -1,0 +1,197 @@
+@prefix ex: <http://example.org/ooty#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Avalanche_Lake a ex:Lake ;
+    rdfs:label "Avalanche Lake" ;
+    ex:distanceKm 28 ;
+    ex:rating 4.5e+00 .
+
+ex:Catherine_Falls a ex:Waterfall ;
+    rdfs:label "Catherine Falls" ;
+    ex:distanceKm 32 ;
+    ex:rating 4.4e+00 .
+
+ex:Chocolate_Shop_A a ex:ChocolateShop ;
+    rdfs:label "Chocolate Shop A" ;
+    ex:distanceKm 1 ;
+    ex:rating 4.2e+00 .
+
+ex:Chocolate_Shop_B a ex:ChocolateShop ;
+    rdfs:label "Chocolate Shop B" ;
+    ex:distanceKm 2 ;
+    ex:rating 4e+00 .
+
+ex:Continental_Grill_A a ex:ContinentalRestaurant ;
+    rdfs:label "Continental Grill A" ;
+    ex:distanceKm 12 ;
+    ex:rating 4.5e+00 .
+
+ex:Continental_Grill_B a ex:ContinentalRestaurant ;
+    rdfs:label "Continental Grill B" ;
+    ex:distanceKm 2 ;
+    ex:rating 4.1e+00 .
+
+ex:Doddabetta_Peak a ex:Peak ;
+    rdfs:label "Doddabetta Peak" ;
+    ex:distanceKm 9 ;
+    ex:rating 4.4e+00 .
+
+ex:Dolphins_Nose a ex:ScenicPoint ;
+    rdfs:label "Dolphins Nose" ;
+    ex:distanceKm 26 ;
+    ex:rating 4.5e+00 .
+
+ex:Emerald_Lake a ex:Lake ;
+    rdfs:label "Emerald Lake" ;
+    ex:distanceKm 25 ;
+    ex:rating 4.3e+00 .
+
+ex:Govt_Botanical_Garden a ex:BotanicalGarden ;
+    rdfs:label "Govt Botanical Garden" ;
+    ex:distanceKm 2 ;
+    ex:rating 4.4e+00 .
+
+ex:Italian_Bistro_A a ex:ItalianRestaurant ;
+    rdfs:label "Italian Bistro A" ;
+    ex:distanceKm 1 ;
+    ex:rating 4.4e+00 .
+
+ex:Italian_Bistro_B a ex:ItalianRestaurant ;
+    rdfs:label "Italian Bistro B" ;
+    ex:distanceKm 3 ;
+    ex:rating 4.2e+00 .
+
+ex:Lambs_Rock a ex:ScenicPoint ;
+    rdfs:label "Lambs Rock" ;
+    ex:distanceKm 25 ;
+    ex:rating 4.3e+00 .
+
+ex:Nilgiri_Mountain_Railway a ex:Railway ;
+    rdfs:label "Nilgiri Mountain Railway" ;
+    ex:distanceKm 1 ;
+    ex:rating 4.6e+00 .
+
+ex:North_Indian_Dhaba_A a ex:NorthIndianRestaurant ;
+    rdfs:label "North Indian Dhaba A" ;
+    ex:distanceKm 3 ;
+    ex:rating 4e+00 .
+
+ex:Ooty_Lake a ex:Lake ;
+    rdfs:label "Ooty Lake" ;
+    ex:distanceKm 2 ;
+    ex:rating 4.1e+00 .
+
+ex:Pine_Forest a ex:ScenicPoint ;
+    rdfs:label "Pine Forest" ;
+    ex:distanceKm 7 ;
+    ex:rating 4.2e+00 .
+
+ex:Pykara_Falls a ex:Waterfall ;
+    rdfs:label "Pykara Falls" ;
+    ex:distanceKm 20 ;
+    ex:rating 4.2e+00 .
+
+ex:Pykara_Lake a ex:Lake ;
+    rdfs:label "Pykara Lake" ;
+    ex:distanceKm 20 ;
+    ex:rating 4.3e+00 .
+
+ex:Rose_Garden a ex:Park ;
+    rdfs:label "Rose Garden" ;
+    ex:distanceKm 1.5e+00 ;
+    ex:rating 4.3e+00 .
+
+ex:Sims_Park a ex:Park ;
+    rdfs:label "Sims Park" ;
+    ex:distanceKm 20 ;
+    ex:rating 4.4e+00 .
+
+ex:South_Indian_Mess_A a ex:SouthIndianRestaurant ;
+    rdfs:label "South Indian Mess A" ;
+    ex:distanceKm 1 ;
+    ex:rating 4.3e+00 .
+
+ex:South_Indian_Mess_B a ex:SouthIndianRestaurant ;
+    rdfs:label "South Indian Mess B" ;
+    ex:distanceKm 2 ;
+    ex:rating 4e+00 .
+
+ex:St_Stephens_Church a ex:Church ;
+    rdfs:label "St Stephens Church" ;
+    ex:distanceKm 1 ;
+    ex:rating 4.3e+00 .
+
+ex:Tea_Factory_A a ex:TeaFactory ;
+    rdfs:label "Tea Factory A" ;
+    ex:distanceKm 8 ;
+    ex:rating 4e+00 .
+
+ex:Tea_Factory_B a ex:TeaFactory ;
+    rdfs:label "Tea Factory B" ;
+    ex:distanceKm 12 ;
+    ex:rating 4.1e+00 .
+
+ex:Tea_Museum a ex:Museum ;
+    rdfs:label "Tea Museum" ;
+    ex:distanceKm 9 ;
+    ex:rating 4.1e+00 .
+
+ex:Thread_Garden a ex:Park ;
+    rdfs:label "Thread Garden" ;
+    ex:distanceKm 3 ;
+    ex:rating 4.2e+00 .
+
+ex:Tribal_Research_Museum a ex:Museum ;
+    rdfs:label "Tribal Research Museum" ;
+    ex:distanceKm 6 ;
+    ex:rating 3.9e+00 .
+
+ex:BotanicalGarden rdfs:subClassOf ex:GardenPark .
+
+ex:Church rdfs:subClassOf ex:Heritage .
+
+ex:NorthIndianRestaurant rdfs:subClassOf ex:IndianDining .
+
+ex:Peak rdfs:subClassOf ex:Viewpoint .
+
+ex:Railway rdfs:subClassOf ex:Heritage .
+
+ex:ChocolateShop rdfs:subClassOf ex:LocalProduce .
+
+ex:ContinentalRestaurant rdfs:subClassOf ex:EuropeanDining .
+
+ex:Dining rdfs:subClassOf ex:TourismResource .
+
+ex:EuropeanDining rdfs:subClassOf ex:Dining .
+
+ex:GardenPark rdfs:subClassOf ex:Nature .
+
+ex:IndianDining rdfs:subClassOf ex:Dining .
+
+ex:ItalianRestaurant rdfs:subClassOf ex:EuropeanDining .
+
+ex:LocalProduce rdfs:subClassOf ex:TourismResource .
+
+ex:Museum rdfs:subClassOf ex:Heritage .
+
+ex:SouthIndianRestaurant rdfs:subClassOf ex:IndianDining .
+
+ex:TeaFactory rdfs:subClassOf ex:LocalProduce .
+
+ex:Viewpoint rdfs:subClassOf ex:Nature .
+
+ex:WaterBody rdfs:subClassOf ex:Nature .
+
+ex:Waterfall rdfs:subClassOf ex:WaterBody .
+
+ex:Heritage rdfs:subClassOf ex:TourismResource .
+
+ex:Nature rdfs:subClassOf ex:TourismResource .
+
+ex:Park rdfs:subClassOf ex:GardenPark .
+
+ex:ScenicPoint rdfs:subClassOf ex:Viewpoint .
+
+ex:Lake rdfs:subClassOf ex:WaterBody .
+
